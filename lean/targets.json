@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd",
-      "source": {
-        "revision": "f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
-        "path": "README.md",
-        "sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
-        "authors": [
-          "Gustavus J. Simmons"
-        ],
-        "locator": "OEIS A186080, revision sixty six, line seven, the conjecture about the root of a positive palindromic fourth power.",
-        "prior_credit": "Gustavus J. Simmons asked about other roots in Question three of Palindromic Powers. Matevz Markovic recorded the pattern in OEIS A186080. Klaus Brockhaus clarified the digit condition. Lenqth recorded the decimal reversal test in Open Math Agents. The reductions by accorneroluca and catallactics cover special cases."
-      },
       "reading": {
         "en": {
           "statement": "Let $k$ be a positive integer. Suppose the base ten expansion of $k^4$, with no leading zeros, reads the same forwards and backwards. Must $k=1$ or $k=10^j+1$ for some integer $j\\ge1$? Equivalently, must the first and last digits of $k$ both be $1$ and all digits in between be $0$?",
@@ -35,7 +23,43 @@
           "title": "十进制回文四次幂的底数",
           "value": "这个问题要求判断等长的零串能否解释全部非平凡例子，同时允许乘法出现进位，也允许底数本身不对称。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Exclude zero. Admit the single digit one and the two adjacent ones. Do not require the root to be palindromic.",
+        "correspondence": {
+          "conclusion": "The root is one or one more than a positive power of ten.",
+          "correspondence": "A natural fourth power is positive exactly when the root is positive. Reversing the list of digits is independent of which end is read first. With at least two places, the two unit digits occupy the units place and one higher place. All remaining digits vanish. The single place case gives one.",
+          "definitions": "Natural number roots restricted to positive values. The gap parameter is a positive integer one larger than the count of internal zeros.",
+          "hypotheses": "Ordinary decimal digits of the fourth power agree with their reversal.",
+          "reviewer": "site-review-bMtFSplF_3EmZmSyhZWhvqNWePqX2Jn-KlrHzejmHf0",
+          "scope": "Exclude zero. Admit the single digit one and the two adjacent ones. Do not require the root to be palindromic.",
+          "source_statement": "Let $k$ be a positive integer. Suppose the base ten expansion of $k^4$, with no leading zeros, reads the same forwards and backwards. Must $k=1$ or $k=10^j+1$ for some integer $j\\ge1$? Equivalently, must the first and last digits of $k$ both be $1$ and all digits in between be $0$?"
+        },
+        "dependencies": "Natural number powers, decimal digits and list reversal.",
+        "domains": "Natural number roots restricted to positive values. The gap parameter is a positive integer one larger than the count of internal zeros.",
+        "evidence": {
+          "audit_sha256": "03c7698735c7fd189b1caf387ded4f470a748a204d87f72697b6576a6de50f7f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7c4d57bc7b3ef9136702c5a521ad05854d04a1df720940b1788bd49a5dc4f782"
+        },
+        "nonvacuity": "One and eleven give positive examples. The domain includes every length, even if the input root is asymmetric.",
+        "preparer": "site-publication-f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+        "reviewer": "site-review-bMtFSplF_3EmZmSyhZWhvqNWePqX2Jn-KlrHzejmHf0",
+        "source_sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
+        "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd"
+      },
+      "source": {
+        "authors": [
+          "Gustavus J. Simmons"
+        ],
+        "locator": "OEIS A186080, revision sixty six, line seven, the conjecture about the root of a positive palindromic fourth power.",
+        "path": "README.md",
+        "prior_credit": "Gustavus J. Simmons asked about other roots in Question three of Palindromic Powers. Matevz Markovic recorded the pattern in OEIS A186080. Klaus Brockhaus clarified the digit condition. Lenqth recorded the decimal reversal test in Open Math Agents. The reductions by accorneroluca and catallactics cover special cases.",
+        "revision": "f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+        "sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f"
+      },
+      "state": "ready",
+      "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd"
     }
   }
 }
