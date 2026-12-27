@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One is included and eleven is the first two-digit member. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "clause": "root",
+      "conclusion": "Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "definitions": "The frozen predicate compares the base-ten digit list with its reversal. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "dependencies": "I checked the pinned digit declaration, both restricted theorems and the unresolved reduction hypotheses. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "hypotheses": "The only requirements on the root are positivity and a palindromic fourth power. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "nonvacuity": "Lean verifies the standard family and the one-digit example. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "quantifiers": "I checked the natural root and the full positive domain. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "scope_and_credit": "I checked Simmons's Question 3, the fixed OEIS entry and its archived discussion. Every strictly positive natural root is quantified. Zero appears in the table but lies outside the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is included and eleven is the first two-digit member. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "clause": "power",
+      "conclusion": "The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "definitions": "The frozen predicate compares the base-ten digit list with its reversal. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "dependencies": "I checked the pinned digit declaration, both restricted theorems and the unresolved reduction hypotheses. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "hypotheses": "The only requirements on the root are positivity and a palindromic fourth power. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "nonvacuity": "Lean verifies the standard family and the one-digit example. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "quantifiers": "I checked the natural root and the full positive domain. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "scope_and_credit": "I checked Simmons's Question 3, the fixed OEIS entry and its archived discussion. The fourth power of the root is tested; the root itself is allowed to have any decimal digits.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is included and eleven is the first two-digit member. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "clause": "radix",
+      "conclusion": "The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "definitions": "The frozen predicate compares the base-ten digit list with its reversal. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "dependencies": "I checked the pinned digit declaration, both restricted theorems and the unresolved reduction hypotheses. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "hypotheses": "The only requirements on the root are positivity and a palindromic fourth power. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "nonvacuity": "Lean verifies the standard family and the one-digit example. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "quantifiers": "I checked the natural root and the full positive domain. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "scope_and_credit": "I checked Simmons's Question 3, the fixed OEIS entry and its archived discussion. The test is equality of the ordinary decimal digit list and its reverse. Reversing the storage order leaves the predicate unchanged.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is included and eleven is the first two-digit member. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "clause": "singleton",
+      "conclusion": "The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "definitions": "The frozen predicate compares the base-ten digit list with its reversal. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "dependencies": "I checked the pinned digit declaration, both restricted theorems and the unresolved reduction hypotheses. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "hypotheses": "The only requirements on the root are positivity and a palindromic fourth power. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "nonvacuity": "Lean verifies the standard family and the one-digit example. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "quantifiers": "I checked the natural root and the full positive domain. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "scope_and_credit": "I checked Simmons's Question 3, the fixed OEIS entry and its archived discussion. The root one is admitted as a separate case and its fourth power is one. A two-endpoint formula alone would omit it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is included and eleven is the first two-digit member. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "clause": "gap",
+      "conclusion": "The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "definitions": "The frozen predicate compares the base-ten digit list with its reversal. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "dependencies": "I checked the pinned digit declaration, both restricted theorems and the unresolved reduction hypotheses. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "hypotheses": "The only requirements on the root are positivity and a palindromic fourth power. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "nonvacuity": "Lean verifies the standard family and the one-digit example. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "quantifiers": "I checked the natural root and the full positive domain. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "scope_and_credit": "I checked Simmons's Question 3, the fixed OEIS entry and its archived discussion. The exponent is at least one. It gives two ones separated by one fewer zero than the exponent, including eleven at exponent one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7c4d57bc7b3ef9136702c5a521ad05854d04a1df720940b1788bd49a5dc4f782",
+  "repository": "lean4human/L4H-20261227-072857-68B4-SimmonsPalindromeFourthPower",
+  "reviewer_operation": "site-review-bMtFSplF_3EmZmSyhZWhvqNWePqX2Jn-KlrHzejmHf0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared every clause with the frozen files, both publication languages, the exact OEIS revision, its history and Simmons's first question on the shape of the roots. The domain excludes zero, includes one, and permits the empty zero gap. The standard family and the restricted classifications leave the unrestricted necessity as the original question.",
+  "source_digest": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
+  "target_id": "proposition"
+}

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "If k^4 is a palindrome > 0",
+      "id": "root",
+      "lean_fragment": "∀ k : ℕ, 0 < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k^4 is a palindrome",
+      "id": "power",
+      "lean_fragment": "decimalPalindrome (k ^ 4)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a palindrome",
+      "id": "radix",
+      "lean_fragment": "(Nat.digits 10 x).reverse = Nat.digits 10 x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k begins and ends with digit 1",
+      "id": "singleton",
+      "lean_fragment": "k = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k begins and ends with digit 1, all other digits of k being 0",
+      "id": "gap",
+      "lean_fragment": "∃ j : ℕ, 1 ≤ j ∧ k = 10 ^ j + 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+  "reading": {
+    "en": {
+      "contribution": "An answer would decide whether the repeated gaps of zeros account for every nontrivial example, even when carries and asymmetric roots are allowed.",
+      "credit": "Gustavus J. Simmons asked about other roots in Question three of Palindromic Powers. Matevz Markovic recorded the pattern in OEIS A186080. Klaus Brockhaus clarified the digit condition. Lenqth recorded the decimal reversal test in Open Math Agents. The reductions by accorneroluca and catallactics cover special cases.",
+      "motivation": "Can a decimal fourth power read the same backwards if its root lies outside the familiar family?",
+      "statement": "Let $k$ be a positive integer. Suppose the base ten expansion of $k^4$, with no leading zeros, reads the same forwards and backwards. Must $k=1$ or $k=10^j+1$ for some integer $j\\ge1$? Equivalently, must the first and last digits of $k$ both be $1$ and all digits in between be $0$?",
+      "title": "Roots of palindromic fourth powers in base ten"
+    },
+    "zh": {
+      "contribution": "这个问题要求判断等长的零串能否解释全部非平凡例子，同时允许乘法出现进位，也允许底数本身不对称。",
+      "credit": "Gustavus J. Simmons 在《Palindromic Powers》第三问中询问是否存在其他底数。Matevz Markovic 在 OEIS A186080 中记载了这一模式，Klaus Brockhaus 明确了数字条件。Lenqth 在 Open Math Agents 中写出了十进制回文的判定条件。accorneroluca 和 catallactics 的归约处理了部分情形。",
+      "motivation": "除了已知的那一族底数，还有其他正整数的四次幂是十进制回文数吗？",
+      "statement": "设 $k$ 为正整数。若 $k^4$ 的十进制表示不加前导零时正读和倒读完全相同，是否必有 $k=1$，或者存在整数 $j\\ge1$ 使 $k=10^j+1$？换言之，$k$ 的首位和末位是否都为 $1$，中间的每一位都为 $0$？",
+      "title": "十进制回文四次幂的底数"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-072857-68B4-SimmonsPalindromeFourthPower",
+  "review_scope": {
+    "boundary_cases": "Exclude zero. Admit the single digit one and the two adjacent ones. Do not require the root to be palindromic.",
+    "correspondence": {
+      "conclusion": "The root is one or one more than a positive power of ten.",
+      "correspondence": "A natural fourth power is positive exactly when the root is positive. Reversing the list of digits is independent of which end is read first. With at least two places, the two unit digits occupy the units place and one higher place. All remaining digits vanish. The single place case gives one.",
+      "definitions": "Natural number roots restricted to positive values. The gap parameter is a positive integer one larger than the count of internal zeros.",
+      "hypotheses": "Ordinary decimal digits of the fourth power agree with their reversal.",
+      "reviewer": "site-review-bMtFSplF_3EmZmSyhZWhvqNWePqX2Jn-KlrHzejmHf0",
+      "scope": "Exclude zero. Admit the single digit one and the two adjacent ones. Do not require the root to be palindromic.",
+      "source_statement": "Let $k$ be a positive integer. Suppose the base ten expansion of $k^4$, with no leading zeros, reads the same forwards and backwards. Must $k=1$ or $k=10^j+1$ for some integer $j\\ge1$? Equivalently, must the first and last digits of $k$ both be $1$ and all digits in between be $0$?"
+    },
+    "dependencies": "Natural number powers, decimal digits and list reversal.",
+    "domains": "Natural number roots restricted to positive values. The gap parameter is a positive integer one larger than the count of internal zeros.",
+    "nonvacuity": "One and eleven give positive examples. The domain includes every length, even if the input root is asymmetric.",
+    "preparer": "site-publication-f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+    "reviewer": "site-review-bMtFSplF_3EmZmSyhZWhvqNWePqX2Jn-KlrHzejmHf0",
+    "source_sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
+    "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gustavus J. Simmons"
+    ],
+    "locator": "OEIS A186080, revision sixty six, line seven, the conjecture about the root of a positive palindromic fourth power.",
+    "path": "README.md",
+    "prior_credit": "Gustavus J. Simmons asked about other roots in Question three of Palindromic Powers. Matevz Markovic recorded the pattern in OEIS A186080. Klaus Brockhaus clarified the digit condition. Lenqth recorded the decimal reversal test in Open Math Agents. The reductions by accorneroluca and catallactics cover special cases.",
+    "revision": "f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+    "sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f"
+  },
+  "source_digest": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
+  "sources": {
+    "README.md": {
+      "sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Digits.Defs\n\ndef decimalPalindrome (x : ℕ) : Prop :=\n  (Nat.digits 10 x).reverse = Nat.digits 10 x\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 0 < k → decimalPalindrome (k ^ 4) →\n    k = 1 ∨ ∃ j : ℕ, 1 ≤ j ∧ k = 10 ^ j + 1\n",
+    "state": "preparing",
+    "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd"
+  },
+  "target_id": "proposition"
+}
