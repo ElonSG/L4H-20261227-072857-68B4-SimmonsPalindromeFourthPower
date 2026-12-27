@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-072857-68B4-SimmonsPalindromeFourthPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ee9e0dd12745c54e8da7a51a76ec9265782a7f835a300f28730ad6e5051addbd",
+      "source": {
+        "revision": "f8ad02a440d149a14f90f10a5fa39bdcd3386ea9",
+        "path": "README.md",
+        "sha256": "7193468c46aa1a5011b5954a34e8def8f06dcbc31af3592acda77e09686cd24f",
+        "authors": [
+          "Gustavus J. Simmons"
+        ],
+        "locator": "OEIS A186080, revision sixty six, line seven, the conjecture about the root of a positive palindromic fourth power.",
+        "prior_credit": "Gustavus J. Simmons asked about other roots in Question three of Palindromic Powers. Matevz Markovic recorded the pattern in OEIS A186080. Klaus Brockhaus clarified the digit condition. Lenqth recorded the decimal reversal test in Open Math Agents. The reductions by accorneroluca and catallactics cover special cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be a positive integer. Suppose the base ten expansion of $k^4$, with no leading zeros, reads the same forwards and backwards. Must $k=1$ or $k=10^j+1$ for some integer $j\\ge1$? Equivalently, must the first and last digits of $k$ both be $1$ and all digits in between be $0$?",
+          "title": "Roots of palindromic fourth powers in base ten",
+          "value": "An answer would decide whether the repeated gaps of zeros account for every nontrivial example, even when carries and asymmetric roots are allowed."
+        },
+        "zh": {
+          "statement": "设 $k$ 为正整数。若 $k^4$ 的十进制表示不加前导零时正读和倒读完全相同，是否必有 $k=1$，或者存在整数 $j\\ge1$ 使 $k=10^j+1$？换言之，$k$ 的首位和末位是否都为 $1$，中间的每一位都为 $0$？",
+          "title": "十进制回文四次幂的底数",
+          "value": "这个问题要求判断等长的零串能否解释全部非平凡例子，同时允许乘法出现进位，也允许底数本身不对称。"
+        }
+      }
+    }
+  }
 }
